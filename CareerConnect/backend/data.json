@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "mx7l6c49zwdal3",
+      "name": "Alice Johnson",
+      "email": "student@example.com",
+      "passwordHash": "$2a$10$sUvz6JRDuslI3c4fTwpyLeJBdH/vt0vvoL.2u79gRLk812Jyhf9V2",
+      "role": "student",
+      "createdAt": "2026-12-03T13:24:18.009Z"
+    },
+    {
+      "id": "mx7l6c5o6vvije",
+      "name": "Bob Smith",
+      "email": "bob.student@example.com",
+      "passwordHash": "$2a$10$UP2T/S8gV4g555R6KNQU.eKpi09rT4BRcB8RwzoKc0zKAvoaNMPQm",
+      "role": "student",
+      "createdAt": "2026-12-03T13:24:18.060Z"
+    },
+    {
+      "id": "mx7l6c715vt30f",
+      "name": "TechCorp Recruiter",
+      "email": "recruiter@techcorp.com",
+      "passwordHash": "$2a$10$svw8T24BBUOOeh80GxcqAuEposaeTuLe6QF7fy/5u1UZMNdsdWiJ2",
+      "role": "recruiter",
+      "createdAt": "2026-12-03T13:24:18.109Z"
+    }
+  ],
+  "jobs": [],
+  "applications": []
+}

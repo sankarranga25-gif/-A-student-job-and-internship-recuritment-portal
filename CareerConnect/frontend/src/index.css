@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Open Sans', 'Poppins', system-ui, sans-serif;
+  @apply bg-background text-foreground min-h-screen;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', 'Open Sans', system-ui, sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E7EFF5;
+}
+::-webkit-scrollbar-thumb {
+  background: #0369A1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #075985;
+}
